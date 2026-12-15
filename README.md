@@ -54,7 +54,16 @@ cava-np --theme nord    # start with a specific theme
 cava-np --no-art        # disable album art
 ```
 
-Config: `~/.config/cava-np/config` (theme, bar_width, bar_spacing, bar_shape). Cava itself is configured as usual in `~/.config/cava/config`.
+Config: `~/.config/cava-np/config` (theme, bar_width, bar_spacing, bar_shape), e.g.:
+
+```ini
+theme = catppuccin-mocha-pink
+bar_width = 2
+bar_spacing = 1
+bar_shape = block
+```
+
+Cava itself is configured as usual in `~/.config/cava/config`.
 
 ## License
 

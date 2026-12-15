@@ -2,7 +2,10 @@
 name = "cava-np"
 version = "0.2.0"
 edition = "2021"
-description = "cava audio visualizer with a live MPRIS now-playing readout, in any ANSI terminal"
+description = "Terminal music visualizer with now-playing header, album art, and live themes, built on cava"
+license = "GPL-3.0-only"
+repository = "https://github.com/neoncircuit0/cava-np"
+homepage = "https://github.com/neoncircuit0/cava-np"
 
 [dependencies]
 ctrlc = "3"
