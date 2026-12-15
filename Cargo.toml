@@ -1,0 +1,12 @@
+[package]
+name = "cava-np"
+version = "0.2.0"
+edition = "2021"
+description = "cava audio visualizer with a live MPRIS now-playing readout, in any ANSI terminal"
+
+[dependencies]
+ctrlc = "3"
+image = "0.25"
+
+[profile.release]
+opt-level = "s"
