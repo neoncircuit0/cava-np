@@ -26,14 +26,24 @@ A terminal music visualizer with a now-playing header: cava's spectrum bars unde
 
 ## Requirements
 
-- Rust (cargo) to build
-- `cava` and `playerctl` installed and on PATH
-- kitty terminal for crisp album art (optional)
+- Rust toolchain (via [rustup](https://rustup.rs) or your distro's `rust`/`cargo` package)
+- [cava](https://github.com/karlstav/cava) and [playerctl](https://github.com/altdesktop/playerctl) installed and on PATH
+- [kitty](https://sw.kovidgoyal.net/kitty/) terminal for crisp album art (optional)
 
 ## Install
 
+Clone and install from source:
+
 ```sh
+git clone https://github.com/neoncircuit0/cava-np
+cd cava-np
 cargo install --path .
+```
+
+Or install directly from git in one step:
+
+```sh
+cargo install --git https://github.com/neoncircuit0/cava-np
 ```
 
 ## Usage
