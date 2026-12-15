@@ -65,6 +65,10 @@ bar_shape = block
 
 Cava itself is configured as usual in `~/.config/cava/config`.
 
+### Support
+
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/U1U82AQ6S8)
+
 ## License
 
 GPL-3.0, see [LICENSE](LICENSE). cava-np runs cava as a separate process; cava is GPL-3.0 as well.
