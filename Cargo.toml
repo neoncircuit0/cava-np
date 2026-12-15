@@ -1,6 +1,6 @@
 [package]
 name = "cava-np"
-version = "0.2.0"
+version = "0.1.0"
 edition = "2021"
 description = "Terminal music visualizer with now-playing header, album art, and live themes, built on cava"
 license = "GPL-3.0-only"
